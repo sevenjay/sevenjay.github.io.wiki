@@ -7,6 +7,9 @@ title: Sevenjay's C++ Standard
 
 ## 政策
 1. 以更高警告級別進行更乾淨的編譯[C++CS01][^1]
+   * 新增 http://fcamel-life.blogspot.tw/2014/01/clang-non-local-static.html
+   > 今天試用 clang 編譯程式, 發覺它有個不錯的選項: -Wglobal-constructors。用這選項編譯, 遇到有 non-local static 物件會依賴其它函式 (包含 constructor) 設值時, 會輸出 warning。
+   
 2. 使用自動化建置系統[C++CS02]
 3. 使用版本控制系統[C++CS03]
 
