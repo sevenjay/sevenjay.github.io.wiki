@@ -1,7 +1,7 @@
 ---
 title: Sevenjay's Coding Style
 ---
-一個團隊的編程藝術是非常重要的，以下是我整理歸納的Coding Style，並不只適用於c++，關於原因並不多做說明。
+一個團隊的編程藝術是非常重要的，以下是我整理歸納的c++ Coding Style，關於原因並不多做說明。
 
 [TOC]
 
