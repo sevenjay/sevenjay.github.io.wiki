@@ -9,7 +9,7 @@ title: Sevenjay's C++ Standard
 1. 以更高警告級別進行更乾淨的編譯[C++CS01][^1]
    * 新增 http://fcamel-life.blogspot.tw/2014/01/clang-non-local-static.html
    > 今天試用 clang 編譯程式, 發覺它有個不錯的選項: -Wglobal-constructors。用這選項編譯, 遇到有 non-local static 物件會依賴其它函式 (包含 constructor) 設值時, 會輸出 warning。
-   
+
 2. 使用自動化建置系統[C++CS02]
 3. 使用版本控制系統[C++CS03]
 
@@ -18,7 +18,7 @@ title: Sevenjay's C++ Standard
 
 ## 編程風格
 1. 避免使用巨集[C++CS16][EC02][^2]
-2. 避免魔術[註 1][C++CS17]
+2. 避免魔數[註 1][C++CS17]
 3. 宣告變數時儘可能鄰近其使用點[註 1][C++CS18][EC26]
 4. 總是將變數初始化[註 1][C++CS19][EC04][2]
 實踐方法：每個變數同時宣告又初始化會顯得很繁瑣，又很難在初始化前判斷有無使用到。故限制宣告後在10行以外才初始化的變數，必須宣告時初始化
