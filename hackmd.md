@@ -70,7 +70,8 @@
 
 ## 嵌入
 ```xml
-<iframe width="100%" height="500" src="https://hackmd.io/features" frameborder="0"></iframe>
+<iframe width="100%" height="500" src="https://hackmd.io/features" frameborder="0">
+</iframe>
 ```
 
 ## [簡報模式](/slide-example)
@@ -128,7 +129,6 @@
 ## ToC:
 請使用此語法 `[TOC]` 將目錄嵌入到您的筆記之中
 
-[TOC]
 
 ## 表情符號
 您可以像是這樣使用表情符號 :smile: :smiley: :cry: :wink:
@@ -262,30 +262,28 @@ cond(no)->op2
 ### Graphviz
 ```graphviz
 digraph hierarchy {
+	nodesep=1.0 // increases the separation between nodes
 
-                nodesep=1.0 // increases the separation between nodes
+	node [color=Red,fontname=Courier,shape=box] //All nodes will this shape and colour
+	edge [color=Blue, style=dashed] //All the lines look like this
 
-                node [color=Red,fontname=Courier,shape=box] //All nodes will this shape and colour
-                edge [color=Blue, style=dashed] //All the lines look like this
-
-                Headteacher->{Deputy1 Deputy2 BusinessManager}
-                Deputy1->{Teacher1 Teacher2}
-                BusinessManager->ITManager
-                {rank=same;ITManager Teacher1 Teacher2}  // Put them on the same level
+	Headteacher->{Deputy1 Deputy2 BusinessManager}
+	Deputy1->{Teacher1 Teacher2}
+	BusinessManager->ITManager
+	{rank=same;ITManager Teacher1 Teacher2}  // Put them on the same level
 }
 ```
 ```dot
 digraph hierarchy {
+	nodesep=1.0 // increases the separation between nodes
 
-                nodesep=1.0 // increases the separation between nodes
+	node [color=Red,fontname=Courier,shape=box] //All nodes will this shape and colour
+	edge [color=Blue, style=dashed] //All the lines look like this
 
-                node [color=Red,fontname=Courier,shape=box] //All nodes will this shape and colour
-                edge [color=Blue, style=dashed] //All the lines look like this
-
-                Headteacher->{Deputy1 Deputy2 BusinessManager}
-                Deputy1->{Teacher1 Teacher2}
-                BusinessManager->ITManager
-                {rank=same;ITManager Teacher1 Teacher2}  // Put them on the same level
+	Headteacher->{Deputy1 Deputy2 BusinessManager}
+	Deputy1->{Teacher1 Teacher2}
+	BusinessManager->ITManager
+	{rank=same;ITManager Teacher1 Teacher2}  // Put them on the same level
 }
 ```
 
@@ -384,28 +382,17 @@ Remarkable -- awesome
 'Smartypants, 單引號'
 
 ### 強調
-
 **這是粗體文字**
-
 __這是粗體文字__
-
 *這是斜體文字*
-
 _這是斜體文字_
-
 ~~這是刪除文字~~
-
 上標： 19^th^
-
 下標： H~2~O
-
 ++這是底線文字++
-
 ==這是標記文字==
 
-
 ### 引用區塊
-
 
 > 引用區塊也可以是巢狀的喔...
 >> ...可以多層次的使用...
